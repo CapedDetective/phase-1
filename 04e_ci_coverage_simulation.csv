@@ -1,0 +1,5 @@
+﻿variable,n,intervals,coverage
+X (thickness),30,2000,0.9365
+X (thickness),100,2000,0.9605
+Y (MoCA),30,2000,0.9335
+Y (MoCA),100,2000,0.9485

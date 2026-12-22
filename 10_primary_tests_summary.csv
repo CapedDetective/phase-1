@@ -1,0 +1,5 @@
+﻿id,test,statistic,p-value (raw),p-value (Holm),effect size,estimate [95% CI]
+H-A,ANOVA: thickness across 3 groups,"F(2, 1216) = 84.6",3.917515979914743e-35,1.5670063919658972e-34,"η² = 0.122, ω² = 0.121",—
+H-B,"Welch: thickness, Normal − Dementia",t(157) = 11.4,2.37493720605425e-22,7.124811618162751e-22,g = 1.21,"0.374 mm [0.309, 0.439]"
+H-C,two proportions: E1 in thin vs thick,z = 8.2,2.5447028996552704e-16,2.5447028996552704e-16,"RR = 2.08, OR = 2.85","RD = 0.217 [0.167, 0.268]"
+H-D,"Welch: MoCA, thin − thick",t(1079) = -8.8,6.543380575536037e-18,1.3086761151072074e-17,g = -0.50,"-2.16 points [-2.65, -1.68]"

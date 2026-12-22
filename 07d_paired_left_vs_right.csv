@@ -1,0 +1,2 @@
+﻿comparison,n pairs,mean difference,SE,t,df,p-value,95% CI lower,95% CI upper,d_z (paired),status
+"left − right thickness (paired, mm)",1219,-0.08749958982772765,0.009514873921213524,-9.196085050864026,1218,1.5616959893098122e-19,-0.1061669500529902,-0.0688322296024651,-0.263391118425747,supplementary / exploratory

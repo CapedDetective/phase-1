@@ -1,0 +1,5 @@
+﻿id,question,H0,H1,test,assumptions,effect size,alpha,sidedness
+H-A,Does mean entorhinal thickness differ among the three cognitive groups?,μ_Normal = μ_MCI = μ_Dementia (thickness),at least one mean differs,"one-way ANOVA (F test); robust checks: Welch ANOVA, Kruskal-Wallis",independence; approx. normal within groups; equal variances,"η², ω²",0.05,two-sided
+H-B,Is mean thickness different between Normal and Dementia (pre-specified largest contrast)?,μ_Normal − μ_Dementia = 0,μ_Normal − μ_Dementia ≠ 0,Welch two-sample t test (independent groups),independence; approx. normal means (large n),"Cohen's d / Hedges' g, difference in mm",0.05,two-sided
+H-C,Is the probability of MCI/dementia different between thin and thick cortex?,π(E1|L) = π(E1|not L),π(E1|L) ≠ π(E1|not L),two-proportion z test (≡ chi-square without correction),independence; expected counts ≥ 5,"risk difference, relative risk, odds ratio",0.05,two-sided
+H-D,Is mean MoCA different between thin and thick cortex?,μ_Y(thin) − μ_Y(thick) = 0,μ_Y(thin) − μ_Y(thick) ≠ 0,Welch two-sample t test; check: Mann-Whitney,independence; large n (MoCA is skewed),"Hedges' g, difference in points",0.05,two-sided

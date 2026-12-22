@@ -1,0 +1,7 @@
+﻿parameter,meaning,estimator,estimate,standard error,SE formula
+μ_X,"mean entorhinal thickness (mm), population",sample mean x̄,3.0142461033634125,0.010193368977480856,s / sqrt(n)
+μ_Y,"mean MoCA (points), population",sample mean ȳ,24.383757178014765,0.12701928838448806,s / sqrt(n)
+p_E1,proportion with MCI or dementia,sample proportion p̂,0.31009023789991796,0.01324763455781569,sqrt(p̂(1-p̂)/n)
+δ_X = μ_Normal − μ_Dementia,difference of mean thickness (mm),x̄_N − x̄_D,0.37424601943371005,0.03279548905475429,sqrt(s²_N/n_N + s²_D/n_D)
+δ_Y = μ_Y(thin) − μ_Y(thick),"difference of mean MoCA, thin vs thick cortex",ȳ_L − ȳ_notL,-2.1634407386470684,0.2465326456999171,sqrt(s²_L/n_L + s²_notL/n_notL)
+Δ_p = π(E1|L) − π(E1|not L),difference of impairment proportions,p̂_L − p̂_notL,0.21707986756036501,0.025759735176807286,sqrt(p̂₁q̂₁/n₁ + p̂₀q̂₀/n₀)

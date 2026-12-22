@@ -1,0 +1,4 @@
+﻿test,statistic,df,p-value,effect size (η² / ε²)
+Classical one-way ANOVA,84.61839569930409,"(2, 1216)",3.917515979914743e-35,0.12217174164695538
+Welch ANOVA (unequal variances),77.50190638834538,"(2, 276.2)",1.922677903062012e-27,
+Kruskal-Wallis (rank-based),134.75621881715287,2,5.470901337768745e-30,0.10917452205357966
